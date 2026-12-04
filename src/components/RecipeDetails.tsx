@@ -1,5 +1,6 @@
-import { Avatar, Divider, Heading, HStack, Text, VStack } from '@chakra-ui/react'
+import { Avatar, Divider, Heading, HStack, Image, Text, VStack } from '@chakra-ui/react'
 import { FiTrendingUp } from 'react-icons/fi'
+import RecipeSteps from './RecipeSteps'
 
 const RecipeDetails = () => {
     return (
@@ -30,6 +31,10 @@ const RecipeDetails = () => {
             </VStack>
 
             {/* Video */}
+            <Image src='https://images.pexels.com/photos/36466434/pexels-photo-36466434.jpeg' borderRadius={20} mt={10} mb={20} />
+
+            {/* Contenido de la receta */}
+            <RecipeSteps />
         </VStack>
     )
 }
